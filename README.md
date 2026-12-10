@@ -1,3 +1,5 @@
+![ai66666vip 官方入口与书签防迷路横幅](./banner.jpg)
+
 # ai66666vip
 
 **官方网址**：[https://ai66666vip.com](https://ai66666vip.com)
@@ -7,13 +9,15 @@
 ## 🌐 访问官方站点
 
 - 官网直达：[https://ai66666vip.com](https://ai66666vip.com)
-- 建议直接将 `https://ai66666vip.com` 添加到浏览器书签，避免通过第三方搜索误入相似域名。
+- 建议直接将 `https://ai66666vip.com` 添加到浏览器书签（`Ctrl + D`），避免通过第三方搜索误入相似域名。
 
-## ✨ 主要服务范围
+## ✨ 主要服务与适用场景
 
-- **ChatGPT Plus / GPT 系列**：AI 对话与科研写作工具订阅
-- **Claude Pro**：长文本分析与编程辅助工具订阅
-- **Gemini**：Google AI 会员订阅与模型体验
+![主流 AI 效率工具场景速查表](./scenarios.jpg)
+
+- **ChatGPT Plus / GPT 系列**：AI 对话与科研写作润色工具订阅
+- **Claude Pro**：长文精读与编程工程开发辅助订阅
+- **Gemini**：Google 多模态 AI 会员订阅与资料整理
 - **其他常用 AI 创作与办公工具**：Grok、可灵、设计类 AI 等
 
 ## 📌 使用提示
